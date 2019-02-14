@@ -4,15 +4,22 @@ Chart area shows rectangles defined by a percentage width. Each rectangle can co
 #Props
 
 ```
-datasets: {
-  title: String,
-  class: String,
-  value: Number,
-  percent: Number,
-  innerSquare: {title: String, value: Number, percent: Number}
-}[],
+datasets: OuterSquare[],
 height: Number // default: 180
 id: String,
 units: String, //default: %
 legend: Legend[]
+
+TYPES
+OuterSquare = {
+  ...Sqaure,
+  class: String,
+  innerSquare: Square
+}
+
+Square = {
+  title: String,
+  value: Number,
+  percent: Number
+}
 ```
