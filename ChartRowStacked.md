@@ -8,7 +8,7 @@ Creates a single stacked row with each portion corresponding to a percentage val
 ```
 title: String,
 theme: String,
-rows: Row[],
+rows: ChartPart[],
 legend: Legend,
 units: String //default: %
 ```
