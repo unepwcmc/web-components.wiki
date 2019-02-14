@@ -19,4 +19,10 @@ LineColour: {
   line: String,
   text: String
 }
+
+Row = {
+  label: String,
+  value?: Number, //uses percent as value if value is not present
+  percent: Number
+}
 ```
