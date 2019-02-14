@@ -6,6 +6,6 @@ This is a simple set of rows with value and text labels.
 ```
 title: String,
 theme: String, //must correspond to css class
-rows: Row[],
+rows: ChartPart[],
 units: String //default: %
 ```
