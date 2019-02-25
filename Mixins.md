@@ -7,9 +7,9 @@ The mixin accepts as parameters: `toggleVariable`, `closeCallback`, `openCallbac
 
 The mixin will first try to append focus logic to the open and close methods used by the component using the mixin. For this logic to work, the event object must be passed to the open and close methods. This is used to only apply auto-focussing when using a keyboard to navigate. (The check doesn't work in IE and will always apply auto-focussing). If no event is passed, no auto-focussing will take place.
 
-If the callbacks aren't provided, the mixin will watch the toggleVariable to see when the modal/popup closes and opens. Auto-focussing takes place for keyboard and mouse clicks using this method.
+If the callbacks aren't provided, the mixin will watch the `toggleVariable` to see when the modal/popup closes and opens. Auto-focussing takes place for keyboard and mouse clicks using this method.
 
-If the open and close methods exist on different components (therefore relying on a store or events to close and open the modal/popup), the later method of watching the `toggleVariable` can still be used.
+If the open and close methods exist on different components (therefore relying on a store or events to close and open the modal/popup), the latter method of watching the `toggleVariable` can still be used.
 
 The close and open methods on the component should not take any parameters beyond the event. If this is necessary, consider extracting the logic that controls _only_ displaying/hiding the popup/modal into new close/open methods.
 
