@@ -1,4 +1,7 @@
 # Mixin-focus-capture
+
+**The modal must be hidden by using css and a conditional class to set display to something other than none. If v-if is used the component is not created and thus cannot be accessed to add focus logic!**
+
 Traps the focus to all focusable elements inside the 'modal' element. The modal element is defined by assigning `this.mixinModalId` or is taken as the entire Vue component if `this.mixinModalId` is not defined.
 
 `this.mixinTriggerId` should be the button responsible for opening the modal. The focus is returned to this element when the modal is closed, if this data property is set. On opening the modal, the first input is focused and tabbing will cycle through all inputs.
