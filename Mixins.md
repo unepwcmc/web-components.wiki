@@ -18,3 +18,6 @@ The close and open methods on the component should not take any parameters beyon
 
 # Mixin-popup-close-listeners
 Adds event listeners for clicks outside the component or escape keydown events and calls a function, passed to the mixin as a parameter (that should close the associated popup). which events are listened to can be configured by the params `closeOnClickOutside` and `closeOnEscKeypress`
+
+# Mixin-ids
+Use this to generate a unique id for a component (when inside the component) or to create a unique key for a v-for element.
