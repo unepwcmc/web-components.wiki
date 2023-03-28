@@ -5,9 +5,6 @@
 If the following doesn't work, work your way through the whole README.md and check that all the steps have been implemented, and add any missing steps to this documentation.
 
 - add ```//= link wcmc_components_manifest.js``` to the config/manifest.json
-- change ```table_attr``` to ```table_attribute```
-- change ```Tool.attributes_to_json('filters')``` to ```Tool.table_filters_with_options.to_json```
-- change ```Tool.attributes_to_json('legends')``` to ```Tool.table_legends_with_options.to_json```
 - add ```add_form_methods_for_associated_records``` to filterable classes if they should be editable
 
 ## 0.4.0 to 1.0.0
