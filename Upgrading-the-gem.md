@@ -2,6 +2,8 @@
 
 **Incomplete: please add more if you find them**
 
+If the following doesn't work, work your way through the whole README.md and check that all the steps have been implemented, and add any missing steps to this documentation.
+
 - add ```//= link wcmc_components_manifest.js``` to the config/manifest.json
 - change ```table_attr``` to ```table_attribute```
 - change ```Tool.attributes_to_json('filters')``` to ```Tool.table_filters_with_options.to_json```
